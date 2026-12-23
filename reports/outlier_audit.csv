@@ -1,0 +1,12 @@
+Dataset,Column,Outliers
+da_customer_profiles.csv,Total_Orders,0
+da_customer_profiles.csv,Total_Revenue,0
+da_customer_profiles.csv,Churned,6
+da_product_catalogue.csv,MRP,0
+da_product_catalogue.csv,COGS,0
+da_product_catalogue.csv,Stock_Units,0
+da_product_catalogue.csv,Avg_Monthly_Sales,0
+da_sales_transactions (1).csv,Units,0
+da_sales_transactions (1).csv,Unit_Price,0
+da_sales_transactions (1).csv,Discount_Pct,0
+da_sales_transactions (1).csv,Return_Flag,97

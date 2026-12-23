@@ -1,0 +1,4 @@
+Dataset,Rows_Before,Rows_After,Missing_Before,Missing_After,Values_Imputed,Duplicates_Before,Duplicates_After,Date_Columns_Converted
+da_customer_profiles.csv,200,200,0,0,0,0,0,"First_Purchase_Date, Last_Purchase_Date"
+da_product_catalogue.csv,50,50,0,0,0,0,0,
+da_sales_transactions (1).csv,1000,1000,0,0,0,0,0,Date

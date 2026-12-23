@@ -1,0 +1,29 @@
+Dataset,Column,Data_Type,Missing_Values,Missing_Percentage,Outliers
+da_customer_profiles.csv,Customer_ID,str,0,0.0,
+da_customer_profiles.csv,City,str,0,0.0,
+da_customer_profiles.csv,Age_Band,str,0,0.0,
+da_customer_profiles.csv,Gender,str,0,0.0,
+da_customer_profiles.csv,Acquisition_Channel,str,0,0.0,
+da_customer_profiles.csv,First_Purchase_Date,str,0,0.0,
+da_customer_profiles.csv,Total_Orders,int64,0,0.0,0.0
+da_customer_profiles.csv,Total_Revenue,int64,0,0.0,0.0
+da_customer_profiles.csv,Last_Purchase_Date,str,0,0.0,
+da_customer_profiles.csv,Churned,int64,0,0.0,
+da_product_catalogue.csv,Product_ID,str,0,0.0,
+da_product_catalogue.csv,Name,str,0,0.0,
+da_product_catalogue.csv,Category,str,0,0.0,
+da_product_catalogue.csv,MRP,int64,0,0.0,0.0
+da_product_catalogue.csv,COGS,int64,0,0.0,0.0
+da_product_catalogue.csv,Stock_Units,int64,0,0.0,0.0
+da_product_catalogue.csv,Avg_Monthly_Sales,int64,0,0.0,0.0
+da_sales_transactions (1).csv,Transaction_ID,str,0,0.0,
+da_sales_transactions (1).csv,Date,str,0,0.0,
+da_sales_transactions (1).csv,Customer_ID,str,0,0.0,
+da_sales_transactions (1).csv,Product_ID,str,0,0.0,
+da_sales_transactions (1).csv,Category,str,0,0.0,
+da_sales_transactions (1).csv,Units,int64,0,0.0,0.0
+da_sales_transactions (1).csv,Unit_Price,int64,0,0.0,0.0
+da_sales_transactions (1).csv,Discount_Pct,int64,0,0.0,0.0
+da_sales_transactions (1).csv,Channel,str,0,0.0,
+da_sales_transactions (1).csv,City,str,0,0.0,
+da_sales_transactions (1).csv,Return_Flag,int64,0,0.0,

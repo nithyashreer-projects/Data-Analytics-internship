@@ -1,0 +1,4 @@
+Dataset,Rows,Columns,Duplicate_Rows
+da_customer_profiles.csv,200,10,0
+da_product_catalogue.csv,50,7,0
+da_sales_transactions (1).csv,1000,11,0

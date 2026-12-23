@@ -1,0 +1,7 @@
+Validation_Check,Issue_Count
+Unmatched Product IDs,0
+Product Category Mismatches,888
+Unmatched Customer IDs,0
+Invalid Customer Date Ranges,42
+Sales Before First Purchase,500
+Sales After Last Purchase,221
